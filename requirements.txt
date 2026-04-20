@@ -1,0 +1,35 @@
+# DIAPREDICT Requirements
+# Core data science libraries
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Hyperparameter tuning
+optuna
+
+# Web application
+streamlit
+
+# AI Agent framework
+crewai
+crewai-tools
+
+# LLM integration
+langchain
+langchain-community
+
+# Environment variables
+python-dotenv==1.0.0
+
+# HTTP requests
+requests==2.31.0
+
+# PDF generation
+reportlab==4.0.7
+
+# Additional dependencies
+pydantic==2.4.2
+pydantic-core==2.10.1
