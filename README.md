@@ -264,6 +264,22 @@ This project is for educational purposes only.
 ## 🤝 Contributing
 
 This is an educational project. Feel free to modify and extend it for your learning purposes.
+## 📸 Screenshots
+
+### 🧾 Input Form
+![Input](screenshots/input_data.png)
+
+### 📊 Prediction Result
+![Prediction](screenshots/predict_result.png)
+
+### 🤖 Result Explanation
+![Explanation](screenshots/result_explainer.png)
+
+### 📈 Historical Report
+![History](screenshots/historical_report.png)
+
+### 📄 Report Generator
+![Report](screenshots/report_generator.png)
 
 ## 📞 Support
 
